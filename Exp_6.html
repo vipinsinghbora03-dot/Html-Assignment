@@ -1,32 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple Product Page</title>
-    <style>
-        #heading{
-            color:red;
-            background-color: aquamarine;
-            border-block: dotted;
-
-
-        }
-    </style>
-    
-    
-
-    <!--Linking CSS file-->
-    <link rel = "stylesheet" href = "stylesheet.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Page - Wireless Headphones</title>
+  <style>
+* {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f2f0eb;
+      color: #222222;
+      margin: 0;
+      padding: 40px 20px;
+    }
+    #product-card {
+      width: 340px;
+      margin: 0 auto;
+      padding: 24px;
+      border: 2px solid #dddddd;
+      border-radius: 14px;
+      background-color: #ffffff;
+      text-align: center;
+    }
+    .product-image {
+      width: 280px;
+      height: 280px;
+      border: 1px solid #eeeeee;
+      border-radius: 10px;
+      margin: 0 auto 16px;
+    }
+    .product-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-top: 4px;
+      margin-bottom: 6px;
+    }
+    .product-rating {
+      font-size: 0.9rem;
+      color: #d4a017;
+      margin-bottom: 10px;
+    }
+    .product-price {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #d32f2f;
+      margin-bottom: 4px;
+    }
+    .product-price .original-price {
+      font-size: 0.95rem;
+      font-weight: normal;
+      color: #888888;
+      text-decoration: line-through;
+      margin-left: 8px;
+    }
+    .product-description {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #555555;
+      text-align: left;
+      margin-top: 14px;
+      margin-bottom: 20px;
+      padding: 0 4px;
+    }
+    .product-features {
+      text-align: left;
+      font-size: 0.88rem;
+      color: #444444;
+      margin-bottom: 20px;
+      padding-left: 20px;
+    }
+    .product-features li {
+      margin-bottom: 6px;
+    }
+    .color-options {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .swatch {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      outline: 1px solid #cccccc;
+    }
+    .add-to-cart {
+      width: 100%;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      background-color: #2e7d32;
+      color: white;
+      font-size: 1rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+    .buy-now {
+      width: 100%;
+      padding: 12px 20px;
+      border: 2px solid #1a1a2e;
+      border-radius: 8px;
+      background-color: transparent;
+      color: #1a1a2e;
+      font-size: 1rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+  </style>
 </head>
 <body>
-    <h1 style="color:red;
-            background-color: aquamarine;
-            border-block: dotted;
-            box-sizing: content-box;
-            width: 300px;">My E-comerce Store</h1>
-
-    <!--Product Selection-->
-    
+  <div id="product-card">
+    <img class="product-image" src="C:\Users\vipin\Downloads\headphon.png" alt="Wireless Bluetooth Headphones">
+    <p class="product-title">Wireless Bluetooth Headphones</p>
+    <p class="product-rating">★★★★☆ (4.3 · 2,148 ratings)</p>
+    <p class="product-price">
+      ₹2,499
+      <span class="original-price">₹3,999</span>
+    </p>
+    <p class="product-description">
+      Enjoy rich, immersive sound with these lightweight wireless
+      headphones. Featuring a 20-hour battery life, quick charging,
+      and a comfortable over-ear design perfect for daily use, travel,
+      and long work sessions.
+    </p>
+    <ul class="product-features">
+      <li>Active noise cancellation</li>
+      <li>20-hour battery life on a single charge</li>
+      <li>Bluetooth 5.2 with 10m range</li>
+      <li>Foldable design with carry case included</li>
+    </ul>
+    <div class="color-options">
+      <span class="swatch" style="background-color:#111111;"></span>
+      <span class="swatch" style="background-color:#1e3a8a;"></span>
+      <span class="swatch" style="background-color:#b91c1c;"></span>
+      <span class="swatch" style="background-color:#e5e7eb;"></span>
+    </div>
+    <button class="add-to-cart">Add to Cart</button>
+    <button class="buy-now">Buy Now</button>
+  </div>
 </body>
 </html>
