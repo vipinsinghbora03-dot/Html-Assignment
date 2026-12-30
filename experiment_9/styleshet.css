@@ -30,6 +30,7 @@ header{
     border-radius: 10px;
     text-align: center;
     box-shadow: 0 3px 8px #00000015;
+    cursor: pointer;
 }
 .product-icon{
     display: grid;
